@@ -17,3 +17,19 @@ A dated record of what was done, what was learned and what comes next.
 
 **Next**
 - Layer 4: map the coverage and gaps of the public 2014–17 sonar data (Geoscience Australia).
+
+## 2026-12-12 (evening): contract terms and data deep dive
+
+**Done**
+- [docs/contract-terms.md](docs/contract-terms.md): current contract (US$70M flat, no find no fee, ~15,000 km², extended to 30 Jun 2027, 7,428.54 km² remaining), compared with the tiered 2018 deal.
+- [docs/data-sources.md](docs/data-sources.md): core and rare datasets by layer, including barnacle geochemistry (Al-Qattan 2023), CTBTO hydroacoustics (Kadri 2024), NOAA drifters, the CAPTION vessel tracker and GA sonar for coverage gaps.
+
+**Findings**
+- Our constant-true-track fit (notebook 02, **34.5°S 93.6°E**) lands about 30 km from the UGIB last estimated position (**34.23°S 93.78°E**), which is the centre of Ocean Infinity's current zone. Independent methods agreeing is a good sign, though both rest on the same satellite data.
+- The least-used evidence is **debris drift backed by real drifter data and barnacle isotopes**, because it doesn't depend on the satellite data.
+
+**Next (target-oriented order)**
+1. Layer 3: back-track drift with NOAA drifters + OceanParcels, constrained by the 27+ debris finds.
+2. Layer 4: build a coverage map (GA 2014–17 + 2018/2025–26 proxies) and list the unsearched or poorly scanned patches.
+3. Layer 2: end-of-flight band width from Iannello & Ulich 2024.
+4. Layer 5: combine everything and rank patches inside and outside OI's remaining area.

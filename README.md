@@ -31,13 +31,13 @@ Each notebook runs in Google Colab with no installation. Click the badge at the 
 - constant true track ends near **34.5°S 93.6°E**, inside Ocean Infinity's current zone
 - great circle ends near **38°S 88.7°E**, the area concentrated on by the 2014–17 search
 
-The pings alone can't choose between them. The other layers have to.
+The pings alone can't choose between them. The other layers have to. The constant-true-track result lands about 30 km from the independent UGIB estimate (34.23°S 93.78°E).
 
 ![Layer 1 end points](figures/mh370_layer1_endpoints.png)
 
 Limitations: no winds, a constant ground speed, no fuel model and no turns after 19:41 UTC. See each notebook for details.
 
-See the [research log](research-log.md) for dated progress notes and context.
+See the [research log](research-log.md) for dated progress notes, [contract terms](docs/contract-terms.md) for the Ocean Infinity deal, and [data sources](docs/data-sources.md) for every dataset we use or plan to use, including the rare ones.
 
 ## Data and sources
 
