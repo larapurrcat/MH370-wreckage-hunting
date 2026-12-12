@@ -37,6 +37,8 @@ The pings alone can't choose between them. The other layers have to.
 
 Limitations: no winds, a constant ground speed, no fuel model and no turns after 19:41 UTC. See each notebook for details.
 
+See the [research log](research-log.md) for dated progress notes and context.
+
 ## Data and sources
 
 - Inmarsat signalling log (released by Malaysia, May 2014). CSV extraction by [davetaz/mh370-data](https://github.com/davetaz/mh370-data) (MIT), copied in `data/`.
