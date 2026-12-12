@@ -44,7 +44,7 @@
 ## Unusual evidence channels
 | Source | Status |
 |---|---|
-| ⭐⭐ [Kadri et al. 2024, *Scientific Reports*: hydroacoustic signals from aircraft impacts](https://nature.com/articles/s41598-024-60529-1.pdf) | CTBTO hydrophones (Cape Leeuwin) picked up crashes more than 3,000 km away. Only one weak candidate signal exists for MH370, and they propose calibration experiments on the 7th arc. Raw CTBTO data is available through the [vDEC programme](https://www.ctbto.org/resources/for-researchers-experts/vdec) for approved researchers. See also [CTBTO SnT 2025 poster](https://conferences.ctbto.org/event/30/contributions/5606/) |
+| ⭐⭐ [Kadri et al. 2024, *Scientific Reports*: hydroacoustic signals from aircraft impacts](https://nature.com/articles/s41598-024-60529-1.pdf) | CTBTO hydrophones (Cape Leeuwin) picked up crashes more than 3,000 km away. Only one weak candidate signal exists for MH370, and they propose calibration experiments on the 7th arc. Raw CTBTO data is available through the [vDEC programme](https://www.ctbto.org/resources/for-researchers-experts) for approved researchers. See also [CTBTO SnT 2025 poster](https://conferences.ctbto.org/event/30/contributions/5606/) |
 | WSPR radio-propagation analysis (Godfrey) | Points to 29.128°S 99.934°E. **Treat with scepticism.** The method is disputed and the hotspot has moved several times |
 
 ## How these turn into a target
