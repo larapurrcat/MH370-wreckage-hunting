@@ -40,6 +40,9 @@
 | ⭐ [MH370-CAPTION vessel tracking](https://mh370-caption.net/) | Families' group site tracking OI vessels with KMZ updates. Ship tracks are a proxy for 2025–26 AUV coverage |
 | ⭐ [Victor Iannello's blog](https://mh370.radiantphysics.com/) | The main independent-analyst hub. Posts and comments contain current coverage maps and unscanned patches (e.g. ~30 km² near 34.53°S 93.84°E) |
 | [GEBCO global bathymetry](https://www.gebco.net/) | Seafloor terrain for the whole arc, used to rate how hard each patch is to search |
+| ⭐ **[AusSeabed web feature service](https://warehouse.ausseabed.gov.au/geoserver/wfs?request=GetCapabilities)** (used in notebook 03) | Machine-readable **footprints** of the Phase 2 sonar (`MH370_Phase_2_Sonar_Imagery_…_Deep_Tow__SSS__5m` is the detailed one; DHJ and Go Phoenix SAS are coarse boxes) and Phase 1 bathymetry/backscatter. CC-BY 4.0. Much easier than downloading terabytes of imagery |
+| ⭐ [MH370 Phase 1 150 m bathymetry, Cloud-Optimised GeoTIFF](https://files.ausseabed.gov.au/survey/Southern%20Indian%20Ocean%20(MH370)%20Bathymetry%202017%20150m.zip) | 200 MB zip; notebook 03 reads it remotely for depth and slope |
+| ⭐⭐ [ATSB/GA MH370 data review 2022](https://atsb.gov.au/sites/default/files/2024-02/mh370-data-review-2022-final-report-v2.pdf) | GA re-checked the 2014–17 sonar near 33.18°S 95.3°E: 72.8 km² of holidays and low-confidence areas, 11 new contacts, "highly unlikely" a debris field is there. Notes GA could **not** access OI's 2018 data. A model for what our gap list should feed into |
 
 ## Unusual evidence channels
 | Source | Status |
@@ -49,3 +52,6 @@
 
 ## How these turn into a target
 The strongest outsider contribution would **combine layers 3 and 4**: real drifter tracks plus the barnacle temperature record, weighted by the ~7,400 km² Ocean Infinity still has to search, plus the gaps in older coverage. That gives a ranked list of patches that is independent of the BFO-based analyses most hotspots rely on.
+
+## Restricted sources
+See [restricted-data.md](restricted-data.md) for datasets that aren't public, who holds them and how to ask for them properly.

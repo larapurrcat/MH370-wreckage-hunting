@@ -1,0 +1,72 @@
+[
+ {
+  "name": "UGIB 2020 (34.23S 93.78E)",
+  "lon": 93.78,
+  "lat": -34.23,
+  "in_2014_17_sonar": false,
+  "km_to_nearest_2014_17_coverage": 9.2,
+  "depth_m": -4098.4,
+  "slope_deg": 2.3,
+  "dist_from_arc_km_plusSE": -6.5
+ },
+ {
+  "name": "Our constant-track fit (34.5S 93.6E)",
+  "lon": 93.6,
+  "lat": -34.5,
+  "in_2014_17_sonar": true,
+  "km_to_nearest_2014_17_coverage": 0,
+  "depth_m": -4182.8,
+  "slope_deg": 1.6,
+  "dist_from_arc_km_plusSE": 3.4
+ },
+ {
+  "name": "OI 2026 ROV check (35.495S 93.596E)",
+  "lon": 93.596,
+  "lat": -35.495,
+  "in_2014_17_sonar": false,
+  "km_to_nearest_2014_17_coverage": 32.5,
+  "depth_m": null,
+  "slope_deg": null,
+  "dist_from_arc_km_plusSE": 82.8
+ },
+ {
+  "name": "Iannello unscanned patch (34.53S 93.84E)",
+  "lon": 93.84,
+  "lat": -34.53,
+  "in_2014_17_sonar": false,
+  "km_to_nearest_2014_17_coverage": 16.1,
+  "depth_m": -4729.1,
+  "slope_deg": 21.8,
+  "dist_from_arc_km_plusSE": 21.1
+ },
+ {
+  "name": "Blelly-Marchand (35.7S 93.0E)",
+  "lon": 93.0,
+  "lat": -35.7,
+  "in_2014_17_sonar": false,
+  "km_to_nearest_2014_17_coverage": 2.2,
+  "depth_m": -4180.2,
+  "slope_deg": 2.3,
+  "dist_from_arc_km_plusSE": 62.6
+ },
+ {
+  "name": "CSIRO back-track (35.6S 92.8E)",
+  "lon": 92.8,
+  "lat": -35.6,
+  "in_2014_17_sonar": false,
+  "km_to_nearest_2014_17_coverage": 5.6,
+  "depth_m": -3956.3,
+  "slope_deg": 3.7,
+  "dist_from_arc_km_plusSE": 42.2
+ },
+ {
+  "name": "Turner (34.2S 93.2E)",
+  "lon": 93.2,
+  "lat": -34.2,
+  "in_2014_17_sonar": false,
+  "km_to_nearest_2014_17_coverage": 14.7,
+  "depth_m": null,
+  "slope_deg": null,
+  "dist_from_arc_km_plusSE": -46.1
+ }
+]

@@ -40,3 +40,13 @@ Source: [Reuters via gCaptain, 11 Jan 2018](https://gcaptain.com/u-s-firm-given-
 1. **The fee isn't available to outside researchers.** Any impact we have comes from giving Ocean Infinity, the Malaysian Ministry of Transport and the analyst community a better-ranked target.
 2. **Timing matters.** The current phase runs through about April 2027, inside a ~7,400 km² box. Analysis that refines *where inside that box*, or shows strong evidence *outside* it before mid-2027, is the most useful.
 3. **"Found" means the main wreck site.** The sonar target that matters is a dense debris field on the seabed at ~4 km depth, not floating debris.
+
+## What "found" would actually take
+
+*Added 2026-12-12.* The contract pays on "the wreckage of the aircraft", and the 2018 deal spelled it out as "locate the wreckage or the flight recorders and present credible evidence confirming their location". In practice that is a chain with three links, and **only the last one is "found"**:
+
+1. **Probability region** (what this project produces). A ranked map of where the wreck is most likely, built from satellite data, drift, flight dynamics and search coverage. Useful, shareable, never "found".
+2. **Sonar contact.** An AUV's sonar shows a dense, man-made-looking debris field on the seabed. Still not "found": the 2014–17 and 2025–26 searches checked several contacts that turned out to be geology or old shipwrecks (e.g. the ROV check at 35.495°S 93.596°E in Jan 2026).
+3. **Visual confirmation and identification.** An ROV or camera survey photographs wreckage that can be tied to 9M-MRO (part numbers, livery, engines, the flight recorders), and the Malaysian Government and investigators accept it. That is what triggers the US$70M fee, and only Ocean Infinity (or whoever Malaysia contracts) can do it.
+
+So the honest framing for every result here is "candidate area" or "probability region", and the honest goal is to make step 2 happen sooner by giving the search team a better-ranked map. Outside researchers can't earn the fee or claim the find, but a strong, transparent probability map shared early can still shape where the AUVs go next.

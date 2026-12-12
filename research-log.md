@@ -33,3 +33,25 @@ A dated record of what was done, what was learned and what comes next.
 2. Layer 4: build a coverage map (GA 2014–17 + 2018/2025–26 proxies) and list the unsearched or poorly scanned patches.
 3. Layer 2: end-of-flight band width from Iannello & Ulich 2024.
 4. Layer 5: combine everything and rank patches inside and outside OI's remaining area.
+
+## 2026-12-12 (night): layer 4, what the 2014–17 sonar covered
+
+**Done**
+- Found a machine-readable source for search coverage: Geoscience Australia's **AusSeabed web feature service** publishes the Phase 2 sonar footprints as polygons (CC-BY 4.0). The detailed side-scan layer covers **103,967 km²** in 6,758 pieces. The DHJ and Go Phoenix SAS layers are only coarse boxes, so they're shown but not counted.
+- [Notebook 03](notebooks/03_search_coverage_gaps.ipynb): downloads the footprints and the Phase 1 150 m bathymetry, rebuilds the 7th arc, measures coverage in ±25 NM and ±40 NM bands, finds gaps inside the searched area, and checks depth and slope at each gap and hotspot. Outputs in [data/layer4/](data/layer4/) and three new figures.
+
+**Findings**
+- **South of ~35.2°S the public record is dense.** 85–100% of the ±25 NM band has sonar data from 39°S to 35.2°S.
+- **Gaps inside the searched area:** 134 gaps over 0.05 km², about 1,400 km² in total (about 840 km² of it within ±25 NM). The largest near the hotspots are two long strips north-west of the arc at 34.4–34.8°S (≈365 km² centred 34.59°S 92.99°E, and ≈68 km² at 34.53°S 93.24°E). They look like strips between sonar passes on fairly flat seafloor (~1–3° slope), so they're a coverage-pattern gap, not a terrain gap.
+- **North of ~34.7°S the public coverage stops** (under 25% of the band, falling to ~3% by 34°S). That's where the UGIB point, our constant-track end point and Iannello's unscanned patch sit. It was searched by Ocean Infinity in 2018 and 2025–26, but **those coverage maps aren't public**. Even GA couldn't access OI's 2018 data for its 2022 review.
+- Iannello's unscanned patch (34.53°S 93.84°E) sits on **~22° slopes** in our 500 m slope grid, about nine times the typical slope in covered ground (median ~2.4°). This supports the idea that steep terrain is where AUV coverage is most likely to be thin.
+- Gaps overall sit on slightly steeper ground than covered seafloor (90th percentile slope 9.3° vs 7.0°).
+
+**What this means**
+- Layer 4 can't say "unsearched" for the region that matters most until we have OI's coverage footprints. Requesting them is now the top data task. See [docs/restricted-data.md](docs/restricted-data.md).
+- Every result is a **probability region or candidate area**. "Found" needs a sonar contact confirmed visually on the seabed and identified as 9M-MRO; see the new section in [contract-terms.md](docs/contract-terms.md).
+
+**Next**
+1. Ask Ocean Infinity and Malaysia's MOT for coverage footprints (template in restricted-data.md).
+2. Layer 3 (debris drift) and layer 2 (end-of-flight band), which don't depend on that request.
+3. Layer 5: combine layers 1–4 and rank patches, treating "no public data" as unknown, not as searched.

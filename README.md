@@ -16,7 +16,7 @@ This project doesn't claim to have found MH370. It's an open, reproducible attem
 | 1. Flight-path fit | Which autopilot paths fit all seven pings, and where do they end? | ✅ [notebook 02](notebooks/02_flight_path_fit.ipynb) |
 | 2. End of flight | How far from the 7th arc could the plane have come down? | ⏳ |
 | 3. Debris drift | Where do ocean drifters starting on the arc wash up, compared with the real debris? | ⏳ |
-| 4. Searched coverage | Which parts of the arc have already been scanned, and where are the gaps? | ⏳ |
+| 4. Searched coverage | Which parts of the arc have already been scanned, and where are the gaps? | ✅ public 2014–17 part: [notebook 03](notebooks/03_search_coverage_gaps.ipynb) |
 | 5. Combined map | One probability map compared with Ocean Infinity's current zone | ⏳ |
 
 Each notebook runs in Google Colab with no installation. Click the badge at the top of the notebook.
@@ -36,6 +36,10 @@ The pings alone can't choose between them. The other layers have to. The constan
 ![Layer 1 end points](figures/mh370_layer1_endpoints.png)
 
 Limitations: no winds, a constant ground speed, no fuel model and no turns after 19:41 UTC. See each notebook for details.
+
+**Notebook 03 (layer 4).** Using Geoscience Australia's public sonar footprints, 85–100% of the seafloor within ±25 NM of the 7th arc has 2014–17 sonar data between 39°S and 35.2°S. Inside that area there are 134 gaps (over 0.05 km²) adding up to about 1,400 km². The public record then thins out sharply north of ~34.7°S, exactly where most hotspots sit, because that stretch was searched by Ocean Infinity in 2018 and 2025–26 and its coverage isn't public. Layer 4 therefore gives two outputs: a [ranked gap list](data/layer4/gaps_in_2014_17_coverage.csv), and a clear ask for OI's coverage footprints ([how to request it](docs/restricted-data.md)).
+
+![Layer 4 coverage](figures/mh370_layer4_coverage.png)
 
 See the [research log](research-log.md) for dated progress notes, [contract terms](docs/contract-terms.md) for the Ocean Infinity deal, and [data sources](docs/data-sources.md) for every dataset we use or plan to use, including the rare ones.
 
