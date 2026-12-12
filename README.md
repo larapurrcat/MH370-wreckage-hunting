@@ -21,6 +21,13 @@ This project doesn't claim to have found MH370. It's an open, reproducible attem
 
 Each notebook runs in Google Colab with no installation. Click the badge at the top of the notebook.
 
+| Notebook | Run it |
+|---|---|
+| 01 · Satellite pings | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/larapurrcat/MH370-wreckage-hunting/blob/main/notebooks/01_satellite_pings.ipynb) |
+| 02 · Flight-path fit | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/larapurrcat/MH370-wreckage-hunting/blob/main/notebooks/02_flight_path_fit.ipynb) |
+| 03 · Search coverage gaps | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/larapurrcat/MH370-wreckage-hunting/blob/main/notebooks/03_search_coverage_gaps.ipynb) |
+
+
 ## Findings so far
 
 **Notebook 01.** From the raw Inmarsat log we reproduce Inmarsat's timing calibration to within 72 µs (about 11 km). The 7th arc crosses 35°S at 92.9°E. The Doppler model predicts the parked aircraft's 88 Hz exactly, and it shows that only a southbound aircraft fits the 252 Hz measured at 00:11 UTC. The method is the same as the radial-velocity method used to find exoplanets.
