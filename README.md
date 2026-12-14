@@ -64,3 +64,7 @@ See the [research log](research-log.md) for dated progress notes, [contract term
 ## License
 
 Code: MIT. Data files keep their original licenses (see `data/`).
+
+
+## Latest: did a satellite see MH370? (14 Dec 2026)
+A plain-language look at the new Ulich–Bodin satellite-light hypothesis and what we added to it: [docs/satellite-light-explained.md](docs/satellite-light-explained.md). Technical version: [docs/suomi-light-assessment.md](docs/suomi-light-assessment.md).
