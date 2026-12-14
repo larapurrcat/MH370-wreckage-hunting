@@ -43,7 +43,26 @@ Timing check: the light is only 157 NM from the 18:22 radar fix (282 kt in a str
 ## Verdict for now
 Credible enough to log as a **competing hypothesis in layer 5**, not strong enough to replace the UGIB/our 34.5°S fit. Its biggest value to us is that it's testable with open data, and our layer 4 map already says where a 37.4°S wreck could be hiding.
 
+
+## Update, 14 Dec (evening): we measured the pixel ourselves
+Downloaded NASA's raw Day/Night Band files (LAADS collection 5200, VNP02DNB + VNP03DNB) for the three night passes over the spot: 6 Mar 19:12, **7 Mar 18:54** and 8 Mar 18:36 UTC. Scripts: [scripts/viirs_light_measure.py](../scripts/viirs_light_measure.py) and [scripts/viirs_light_figure.py](../scripts/viirs_light_figure.py).
+
+**1. The light is real and the authors' numbers reproduce exactly.** The pixel at 5.36855°N 94.12915°E reads **0.989 nW/cm²/sr** against a local background of 0.252 and noise of 0.065, so it's **0.737 above background, 11.3σ**. The moon and sun were well below the horizon. The pixel directly below it (the next scan line) is also raised at 0.55, so the light spills into a second pixel.
+
+**2. It's absent on the nights before and after.** On 6 Mar the brightest pixel near the spot is 1.9σ, and on 8 Mar it's 2.2σ. Both are ordinary noise. So it isn't a rig, a buoy or an anchored ship. A boat that was there on only one night can't be ruled out this way.
+
+![three nights](../figures/mh370_viirs_three_nights.png)
+
+**3. It isn't unique in the scene, and this is the look-elsewhere test.** On the 7 Mar pass we scanned all open sea within 300 km of the spot (≈261,000 km², away from coasts) using the same local test. **23 dots are at least as bright** (excess ≥ 0.74 nW/cm²/sr), about **one per 11,000 km²**. Several are clusters, like a fishing fleet near 3.5°N 94.2°E. The nearest is 58 km away, at 5.74°N 93.77°E.
+- A circle 10 km across that is fixed *in advance* has roughly a 1 in 140 chance of containing one by luck. That's what makes the claim interesting.
+- But the area the aircraft could have reached by 18:55 is tens of thousands of km², and that holds a handful of such dots. If the path is drawn *after* picking a dot, the match carries far less weight. The key question for Ulich and Bodin is how tightly the BTO/BFO data alone (without the light) pin the 18:55 position, and how many of these 23 dots fall inside that zone.
+- This differs from the "1 in 6 patches" figure quoted by mh370map.com, which probably used smaller patches or a lower threshold. Our rate is for dots at least as bright as this one.
+
+**Updated verdict:** the measurement is solid. Whether the light was MH370 now depends on the *prior* position constraint at 18:55, not on the pixel. It stays a competing scenario in layer 5.
+
+**Not done yet:** the NOAA/EOG VIIRS Boat Detection catalogue needs a free EOG account (eogdata.mines.edu), which Lara would have to create. It would tell us whether EOG's own boat detector flagged this dot and the 23 others.
+
 ## Next steps
-1. Download the three DNB granules (Earthdata login) and re-measure the pixel, its noise and how often the surrounding sea throws up a speck as bright.
+1. ~~Re-measure the pixel~~ (done, see update above). Next: count how many of the 23 bright dots fall inside the 18:55 zone allowed by BTO/BFO alone.
 2. Check the EOG VIIRS Boat Detection catalogue for 6–8 Mar 2014 near 5.37°N 94.13°E.
 3. In layer 5, carry two weighted scenarios (34.5°S and 37.4°S) rather than one.

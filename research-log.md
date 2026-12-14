@@ -86,3 +86,17 @@ A dated record of what was done, what was learned and what comes next.
 1. Get the 2, 6 and 7 Mar DNB granules and re-measure the light and the background.
 2. Check the VIIRS Boat Detection catalogue for the spot.
 3. Carry 34.5°S and 37.4°S as two weighted scenarios in layer 5.
+
+## 2026-12-14 (evening): measured the satellite light in NASA's raw data
+
+**Done**
+- Downloaded the VIIRS Day/Night Band files for 6, 7 and 8 March 2014 (NASA LAADS, Earthdata login via Lara's browser). New scripts: [viirs_light_measure.py](scripts/viirs_light_measure.py) and [viirs_light_figure.py](scripts/viirs_light_figure.py). Figure: [mh370_viirs_three_nights.png](figures/mh370_viirs_three_nights.png).
+
+**Findings**
+- The light reproduces exactly: 0.989 nW/cm²/sr, 0.737 above background, 11.3σ, at 5.36855°N 94.12915°E.
+- Nothing is there on 6 or 8 March (1.9σ and 2.2σ), so it isn't a fixed light.
+- On the same pass, 23 dots at least as bright sit in the open sea within 300 km (about one per 11,000 km²). The light is real but not unique. Its weight depends on how tightly the pings alone fix the 18:55 position.
+
+**Next**
+1. Count the bright dots inside the 18:55 zone allowed by the pings alone (notebook 02 extended backwards).
+2. VIIRS Boat Detection catalogue check (needs an EOG account).
