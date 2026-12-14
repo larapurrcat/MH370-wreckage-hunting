@@ -60,9 +60,24 @@ Downloaded NASA's raw Day/Night Band files (LAADS collection 5200, VNP02DNB + VN
 
 **Updated verdict:** the measurement is solid. Whether the light was MH370 now depends on the *prior* position constraint at 18:55, not on the pixel. It stays a competing scenario in layer 5.
 
-**Not done yet:** the NOAA/EOG VIIRS Boat Detection catalogue needs a free EOG account (eogdata.mines.edu), which Lara would have to create. It would tell us whether EOG's own boat detector flagged this dot and the 23 others.
+
+## Update, 14 Dec (late): what NOAA/EOG's own boat detector says
+EOG's VIIRS Boat Detection (VBD v23, reprocessed "final" daily files for the Indonesia region; free EOG login, CC-BY 4.0) runs an automated detector on the same Day/Night Band images. Files read: `VBD_npp_d2014030{6,7,8}_idn_noaa_ops_v23.csv.gz`, rows within 2–9°N 91–97.5°E.
+
+| Night | Detection within 30 km of the light? | Nearest other detection |
+|---|---|---|
+| 6 Mar 19:14 | none | 62.6 km NW (5.838°N 93.817°E, QF 1 "boat") |
+| **7 Mar 18:55:37** | **yes, 0.0 km: 5.3686°N 94.1296°E, Rad 0.75, QF 3 "blurry detection"** | 57.6 km NW (5.739°N 93.766°E, QF 1 "boat") |
+| 8 Mar 18:36 | none | 61.4 km NW (5.827°N 93.820°E, QF 1 "boat") |
+
+What this adds:
+- **An independent, automated pipeline flagged the light.** That confirms it is a real detection and not an artefact of how anyone processed the image.
+- **EOG did not rate it a clean "boat".** It gave it quality flag 3, "blurry", because its sharpness index is 0.30, below EOG's 0.4 threshold. This matches the second raised pixel we saw.
+- **It looks just like the authors' "probable fishing vessel" 73 km to the south.** That light, at 4.735°N 94.319°E, is also QF 3 with almost the same numbers (Rad 0.69, sharpness 0.29). Typical lit fishing boats in the same scene are sharp: the one 58 km NW has sharpness 0.56 and QF 1.
+- The light 58–62 km NW appears on all three nights, so it's a persistent boat or structure. Nothing like that appears at the candidate spot.
+- **Reading:** "blurry" fits a source that isn't a crisp point: a light seen through thin haze or cloud, or possibly a moving or high-altitude source. The flag alone can't separate an aircraft from a boat under haze. It does mean the light belongs to the same class as a likely boat seen the same night. That weighs slightly toward caution, but it isn't decisive.
 
 ## Next steps
 1. ~~Re-measure the pixel~~ (done, see update above). Next: count how many of the 23 bright dots fall inside the 18:55 zone allowed by BTO/BFO alone.
-2. Check the EOG VIIRS Boat Detection catalogue for 6–8 Mar 2014 near 5.37°N 94.13°E.
+2. ~~VIIRS Boat Detection check~~ (done, see update above).
 3. In layer 5, carry two weighted scenarios (34.5°S and 37.4°S) rather than one.

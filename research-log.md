@@ -100,3 +100,11 @@ A dated record of what was done, what was learned and what comes next.
 **Next**
 1. Count the bright dots inside the 18:55 zone allowed by the pings alone (notebook 02 extended backwards).
 2. VIIRS Boat Detection catalogue check (needs an EOG account).
+
+## 2026-12-14 (late): NOAA/EOG boat-detection check
+
+**Findings**
+- EOG's automated VIIRS Boat Detection independently flagged the 18:55:37 light (5.3686°N 94.1296°E) but rated it **QF 3 "blurry"** (sharpness 0.30, below the 0.4 threshold), not a clean boat.
+- The authors' "probable fishing vessel" 73 km south gets the same flag and nearly identical numbers. Sharp, typical boats in the scene get QF 1.
+- No detections within 30 km on 6 or 8 March. A recurring boat or structure sits about 60 km NW on all three nights.
+- Net effect: the light is confirmed as real, but it falls in the same class as a likely boat seen that night. Details in [docs/suomi-light-assessment.md](docs/suomi-light-assessment.md).
