@@ -108,3 +108,13 @@ A dated record of what was done, what was learned and what comes next.
 - The authors' "probable fishing vessel" 73 km south gets the same flag and nearly identical numbers. Sharp, typical boats in the scene get QF 1.
 - No detections within 30 km on 6 or 8 March. A recurring boat or structure sits about 60 km NW on all three nights.
 - Net effect: the light is confirmed as real, but it falls in the same class as a likely boat seen that night. Details in [docs/suomi-light-assessment.md](docs/suomi-light-assessment.md).
+
+## 2026-12-14 (late): look-elsewhere test for the satellite light
+
+**Findings**
+- The 23 bright dots in the 7 Mar scene merge into 15 distinct sources. All 15 are reachable at 18:55 given the radar fix and the ping-fitted paths.
+- When we force ping-fitted paths through each one, 13 of the other 14 fit about as well as the candidate (χ² within ~1). Their end points span ~36–39°S.
+- So the pings alone don't single out the candidate light. Its weight rests on the authors' specific route (offset turn, then 186° from 18:36–18:40). Script: [suomi_light_lookelsewhere.py](scripts/suomi_light_lookelsewhere.py).
+
+**Next**
+- Share these results with Victor Iannello, Bobby Ulich and Fredrik Bodin (blog comment), and publicly (X). Lara posts.

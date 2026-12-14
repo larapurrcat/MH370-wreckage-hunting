@@ -77,7 +77,18 @@ What this adds:
 - The light 58–62 km NW appears on all three nights, so it's a persistent boat or structure. Nothing like that appears at the candidate spot.
 - **Reading:** "blurry" fits a source that isn't a crisp point: a light seen through thin haze or cloud, or possibly a moving or high-altitude source. The flag alone can't separate an aircraft from a boat under haze. It does mean the light belongs to the same class as a likely boat seen the same night. That weighs slightly toward caution, but it isn't decisive.
 
+
+## Update, 14 Dec (late): could the pings have picked this dot out on their own?
+This is the look-elsewhere question. On the 7 Mar image there are **15 distinct bright sources** in the open sea within 300 km that are at least as bright as the candidate. (The 23 dots merge to 15 once dots within 10 km of each other are combined.) The radar fix, a top speed of 500–520 kt and the ping-fitted 19:41 positions only narrow the 18:55 position to a lens of about 500,000 km². **All 15 sources fall inside it.**
+
+We then repeated the "force the path through the light" test from above for **every one of the 15 sources**. Script: [scripts/suomi_light_lookelsewhere.py](../scripts/suomi_light_lookelsewhere.py).
+- The candidate light fits with best χ² 6.5 (great circle) and 7.0 (constant track).
+- **13 of the other 14 sources fit about as well** (within ~1 χ² unit) in at least one of the two route types. Only the source at 3.50°N 94.21°E fits clearly worse in both. The sampler's own run-to-run noise is about ±1 χ² unit, so smaller differences aren't meaningful.
+- Those alternative paths end anywhere from **~36°S to ~39°S** on the 7th arc, plus a few at 25–27°S.
+
+**What this means:** the Inmarsat data can't tell the candidate apart from the other bright dots in the scene. What singles it out is the specific route the authors modelled: the 18:22 offset turn and a turn to 186° at 18:36–18:40. So the strength of the claim depends on how independently that route was fixed before the light was found. That's a question for Ulich and Bodin, not a flaw we can show. Their offset-turn route may have strong independent reasons we haven't seen in the invite-only report.
+
 ## Next steps
-1. ~~Re-measure the pixel~~ (done, see update above). Next: count how many of the 23 bright dots fall inside the 18:55 zone allowed by BTO/BFO alone.
+1. ~~Re-measure the pixel~~ (done, see update above). Look-elsewhere fit test also done (see above).
 2. ~~VIIRS Boat Detection check~~ (done, see update above).
 3. In layer 5, carry two weighted scenarios (34.5°S and 37.4°S) rather than one.

@@ -54,6 +54,7 @@ for name, tag in PASSES.items():
         ii, jj = np.where(lmax & (excess >= ex))
         for a_, b_ in sorted(zip(ii, jj), key=lambda p: -excess[p])[:12]:
             print(f"    {lat[a_,b_]:.4f}N {lon[a_,b_]:.4f}E  excess {excess[a_,b_]:.2f}  {sigmap[a_,b_]:.1f}σ  {d[a_,b_]:.0f} km from CSL")
+    ii_, jj_ = np.where(lmax & (excess >= ex)); np.save(f'dots_{tag}.npy', np.c_[lat[ii_, jj_], lon[ii_, jj_], excess[ii_, jj_]])
     ci, cj = pi-max(pi-C, 0), pj-max(pj-C, 0)   # position inside the crop
     out[name] = dict(rad=rad[ci-40:ci+41, cj-40:cj+41], peak=peak, ex=ex, sig=sig, n_ex=n_ex, area=area)
 np.save('/tmp/viirs_cutouts.npy', out, allow_pickle=True)
