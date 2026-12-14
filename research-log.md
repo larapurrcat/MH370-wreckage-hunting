@@ -69,3 +69,20 @@ A dated record of what was done, what was learned and what comes next.
 1. Send the requests (Lara) and log replies here.
 2. Check the GEBCO TID grid over 25–35°S along the 7th arc for a survey-shaped footprint (needs download access to GEBCO).
 3. Layer 3 (debris drift) carries on in parallel.
+
+## 2026-12-14: checking the "satellite light" claim
+
+**Done**
+- Read Iannello's 13 Dec post on the Ulich–Bodin "Candidate Suomi Light" (VIIRS night image, 18:55:37 UTC, 5.37°N 94.13°E) and the press around it. Full write-up: [docs/suomi-light-assessment.md](docs/suomi-light-assessment.md).
+- New script [scripts/suomi_light_test.py](scripts/suomi_light_test.py) forces our notebook 02 paths through the light. Figure: [figures/mh370_suomi_light_test.png](figures/mh370_suomi_light_test.png).
+- Checked open archives: NOAA's public AWS copy of the DNB data starts 20 Apr 2014, so the March images need a NASA Earthdata login.
+
+**Findings**
+- Paths through the light end at **36.3–37.6°S** (89.9–90.6°E), matching the authors' ~37.4°S from independent code. The Inmarsat fit is equally good either way (χ² 6.4–6.9), so the light, not the pings, decides between 34.5°S and ~37°S.
+- That area is **99–100% covered** in the public 2014–17 sonar within ±25 NM. If the light was MH370, the wreck is in a long glide zone, in a few small gaps 37–58 km SE of the arc (largest ≈100 km² at 37.48°S 90.12°E), or was missed in existing data.
+- Caution: a re-check reportedly finds a similar speck in ~1 in 6 patches of nearby sea, and unlit boats aren't ruled out. Logged as a competing hypothesis, not a result.
+
+**Next**
+1. Get the 2, 6 and 7 Mar DNB granules and re-measure the light and the background.
+2. Check the VIIRS Boat Detection catalogue for the spot.
+3. Carry 34.5°S and 37.4°S as two weighted scenarios in layer 5.
