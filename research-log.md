@@ -120,3 +120,7 @@ A dated record of what was done, what was learned and what comes next.
 - Share these results with Victor Iannello, Bobby Ulich and Fredrik Bodin (blog comment), and publicly (X). Lara posts.
 
 - 14 Dec 2026: Lara shared the satellite-light results publicly on X (quote of Iannello's post), linking [docs/satellite-light-explained.md](docs/satellite-light-explained.md).
+
+## 2026-12-14 (evening): sonar detection standard, prompted by Fredrik Bodin
+- The ATSB final report confirms a 2 m³ detection spec, chosen to match B777 engine cores that survive high-energy impacts. Detection confidence over the searched area: 97.4% high (>95%), 2.1% lower (~70%), 0.5% gaps. Indicative band: 98.7 / 1.1 / 0.2%. Details in [docs/suomi-light-assessment.md](docs/suomi-light-assessment.md).
+- Next: turn layer 4 coverage into probability of detection, and check how big engine cores stay in near-sonic impacts.

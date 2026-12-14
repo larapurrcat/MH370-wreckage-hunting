@@ -88,6 +88,16 @@ We then repeated the "force the path through the light" test from above for **ev
 
 **What this means:** the Inmarsat data can't tell the candidate apart from the other bright dots in the scene. What singles it out is the specific route the authors modelled: the 18:22 offset turn and a turn to 186° at 18:36–18:40. So the strength of the claim depends on how independently that route was fixed before the light was found. That's a question for Ulich and Bodin, not a flaw we can show. Their offset-turn route may have strong independent reasons we haven't seen in the invite-only report.
 
+
+## Update, 14 Dec (evening): what detection standard did the 2014–17 sonar search use?
+Fredrik Bodin replied to our X thread. He said the seabed search was set up for about 2 m³ objects on an AF447-like assumption, and that a fast, violent end would leave smaller pieces, so the area should be searched again. We checked the ATSB's final report, [The Operational Search for MH370](https://www.atsb.gov.au/sites/default/files/media/5773565/operational-search-for-mh370_final_3oct2017.pdf) (3 Oct 2017):
+
+- **The 2 m³ figure is correct, but the reasoning differs.** The tender required "a feature detection capability, or resolution, of two cubic metres", chosen because "this is the size of the core of B777 engines which are very robust and likely to survive a high energy impact relatively intact, as they did in the case of AF447" (report p. 53). Bidders also had to prove in a deep-water test that they "would reliably detect targets of two cubic metres". So the target was the engine cores, picked *because* they survive violent impacts. It was not an assumption that the whole wreck would stay large.
+- **Confidence of detection** (report pp. 94–95, Figure 73), over the whole searched area: **97.4%** high-confidence coverage (>95% chance of detection), **2.1%** lower-confidence (about 70%, range 50–90%), **0.5%** data gaps (0%). For the "Indicative Search Area" band (out to 27.5 NM NW and 25 NM SE of the arc), which includes ~37.4°S: 98.7% / 1.1% / 0.2%.
+- That works out to an overall chance of detection inside the searched area of roughly **94% or more**, *if* a 2 m³ engine core survived. That's our estimate from the ATSB categories.
+
+**What this means for the 37°S scenario:** a blanket re-search isn't well supported by the detection standard alone. The strongest targets are (1) the lower-confidence patches and data gaps, (2) ground further than ~25 NM from the arc, and (3) the open question of whether the engine cores really stay at 2 m³ or larger in a near-sonic impact. Point 3 is the real crux of Bodin's argument and would be worth checking against high-speed accident records. Next step for layer 4: map ATSB's lower-confidence and gap polygons, if published, so coverage becomes probability of detection.
+
 ## Next steps
 1. ~~Re-measure the pixel~~ (done, see update above). Look-elsewhere fit test also done (see above).
 2. ~~VIIRS Boat Detection check~~ (done, see update above).
