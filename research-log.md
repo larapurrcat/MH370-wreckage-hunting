@@ -118,3 +118,5 @@ A dated record of what was done, what was learned and what comes next.
 
 **Next**
 - Share these results with Victor Iannello, Bobby Ulich and Fredrik Bodin (blog comment), and publicly (X). Lara posts.
+
+- 14 Dec 2026: Lara shared the satellite-light results publicly on X (quote of Iannello's post), linking [docs/satellite-light-explained.md](docs/satellite-light-explained.md).
