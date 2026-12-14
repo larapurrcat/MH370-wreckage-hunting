@@ -55,3 +55,17 @@ A dated record of what was done, what was learned and what comes next.
 1. Ask Ocean Infinity and Malaysia's MOT for coverage footprints (template in restricted-data.md).
 2. Layer 3 (debris drift) and layer 2 (end-of-flight band), which don't depend on that request.
 3. Layer 5: combine layers 1–4 and rank patches, treating "no public data" as unknown, not as searched.
+
+## 2026-12-14: outreach for the coverage outlines, and a new public lead
+
+**Done**
+- Wrote a tailored request for each holder of the 2018 and 2025–26 coverage information: Seabed 2030, Ocean Infinity (enquiry form, press email, LinkedIn pointers), the independent analysts' blogs (Victor Iannello, Richard Godfrey), Malaysia's Ministry of Transport, and Prof. Simon Maskell for feedback on the method. The ask everywhere is outlines only, never sonar imagery.
+
+**Findings**
+- In July 2018 Ocean Infinity announced it was donating the ~120,000 km² of data from its 2018 MH370 search to the Nippon Foundation-GEBCO Seabed 2030 project ([ECO Magazine](https://ecomagazine.com/news/industry/ocean-infinity-donates-data-from-malaysian-airliner-search-to-seabed-2030/)). If that data is in the GEBCO grid, the GEBCO Type Identifier (TID) grid may show the 2018 coverage outline from public data. This is unverified so far. See row 1b in [docs/restricted-data.md](docs/restricted-data.md).
+- Ocean Infinity's spokesperson has said formal communications about the search come through the Malaysian government, so requests to OI staff ask for a pointer, not data.
+
+**Next**
+1. Send the requests (Lara) and log replies here.
+2. Check the GEBCO TID grid over 25–35°S along the 7th arc for a survey-shaped footprint (needs download access to GEBCO).
+3. Layer 3 (debris drift) carries on in parallel.
